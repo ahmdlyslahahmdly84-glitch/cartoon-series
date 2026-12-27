@@ -1,0 +1,69 @@
+<!DOCTYPE html><html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مغامرات الأبطال</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(#69c9ff,#d8f5ff);
+  text-align: center;
+  color: #172554;
+}
+header {
+  background: #172554;
+  color: white;
+  padding: 22px;
+}
+.scene {
+  margin: 20px;
+  padding: 25px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px #0003;
+}
+.character {
+  font-size: 90px;
+  animation: jump 1s infinite alternate;
+}
+@keyframes jump {
+  to { transform: translateY(-15px); }
+}
+button {
+  background: #ff8c00;
+  color: white;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 12px;
+  font-size: 18px;
+  margin: 8px;
+}
+</style>
+</head>
+<body><header>
+<h1>🎬 مغامرات الأبطال</h1>
+<p>مسلسل كرتوني من 30 حلقة</p>
+</header><div class="scene">
+<h2 id="title">الحلقة الأولى: بداية المغامرة</h2>
+<div class="character" id="hero">🦸</div>
+<p id="story">في يوم جميل، استيقظ بطلنا وقرر أن يبدأ مغامرة كبيرة!</p>
+<button onclick="nextEpisode()">الحلقة التالية ⏭️</button>
+</div><script>
+let episode = 1;
+
+function nextEpisode() {
+  if (episode < 30) {
+    episode++;
+  } else {
+    episode = 1;
+  }
+
+  document.getElementById("title").innerText =
+    "الحلقة رقم " + episode;
+
+  document.getElementById("story").innerText =
+    "بدأت مغامرة جديدة! ينتظر بطلنا تحديات وأحداث مثيرة في الحلقة " + episode;
+}
+</script></body>
+</html>
